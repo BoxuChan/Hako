@@ -13,7 +13,7 @@
         "TestingDalamudApiLevel":  15,
         "IsHide":  "False",
         "IsTestingExclusive":  "False",
-        "DownloadCount":  1287,
+        "DownloadCount":  1503,
         "LastUpdate":  0,
         "LoadPriority":  0,
         "DownloadLinkInstall":  "https://github.com/BoxuChan/Skippy/releases/download/2.3.0.0/Skippy.zip",
@@ -21,12 +21,12 @@
         "DownloadLinkUpdate":  "https://github.com/BoxuChan/Skippy/releases/download/2.3.0.0/Skippy.zip",
         "IconUrl":  "https://raw.githubusercontent.com/BoxuChan/Skippy/main/Skippy/assets/icon.png",
         "Tags":  [
-            "Boxu",
-            "Skippy",
-            "SkipCutscene",
-            "Skip",
-            "Cutscene"
-        ]
+                     "Boxu",
+                     "Skippy",
+                     "SkipCutscene",
+                     "Skip",
+                     "Cutscene"
+                 ]
     },
     {
         "Author":  "Boxu",
@@ -42,7 +42,7 @@
         "TestingDalamudApiLevel":  15,
         "IsHide":  "False",
         "IsTestingExclusive":  "False",
-        "DownloadCount":  0,
+        "DownloadCount":  13,
         "LastUpdate":  0,
         "LoadPriority":  0,
         "DownloadLinkInstall":  "https://github.com/BoxuChan/CatTweaks/releases/download/1.4.2.0/CatTweaks.zip",
@@ -50,14 +50,14 @@
         "DownloadLinkUpdate":  "https://github.com/BoxuChan/CatTweaks/releases/download/1.4.2.0/CatTweaks.zip",
         "IconUrl":  "https://raw.githubusercontent.com/BoxuChan/CatTweaks/main/CatTweaks/assets/icon.png",
         "Tags":  [
-            "Boxu",
-            "Cat Tweaks",
-            "CatTweaks",
-            "QoL",
-            "Tweaks",
-            "Login",
-            "AutoLogin"
-        ]
+                     "Boxu",
+                     "Cat Tweaks",
+                     "CatTweaks",
+                     "QoL",
+                     "Tweaks",
+                     "Login",
+                     "AutoLogin"
+                 ]
     },
     {
         "Author":  "Boxu",
@@ -73,7 +73,7 @@
         "TestingDalamudApiLevel":  15,
         "IsHide":  "False",
         "IsTestingExclusive":  "False",
-        "DownloadCount":  139,
+        "DownloadCount":  140,
         "LastUpdate":  0,
         "LoadPriority":  0,
         "DownloadLinkInstall":  "https://github.com/BoxuChan/EmoteCounter/releases/download/1.14.0.1/EmoteCounter.zip",
@@ -81,11 +81,11 @@
         "DownloadLinkUpdate":  "https://github.com/BoxuChan/EmoteCounter/releases/download/1.14.0.1/EmoteCounter.zip",
         "IconUrl":  "https://raw.githubusercontent.com/BoxuChan/EmoteCounter/master/EmoteCounter/assets/icon.png",
         "Tags":  [
-            "Boxu",
-            "EmoteCounter",
-            "Emote",
-            "Counter"
-        ]
+                     "Boxu",
+                     "EmoteCounter",
+                     "Emote",
+                     "Counter"
+                 ]
     },
     {
         "Author":  "Boxu",
@@ -101,7 +101,7 @@
         "TestingDalamudApiLevel":  15,
         "IsHide":  "False",
         "IsTestingExclusive":  "False",
-        "DownloadCount":  113,
+        "DownloadCount":  114,
         "LastUpdate":  0,
         "LoadPriority":  0,
         "DownloadLinkInstall":  "https://github.com/BoxuChan/EmoteCounterHonorific/releases/download/2.0.0.1/EmoteCounterHonorific.zip",
@@ -109,13 +109,13 @@
         "DownloadLinkUpdate":  "https://github.com/BoxuChan/EmoteCounterHonorific/releases/download/2.0.0.1/EmoteCounterHonorific.zip",
         "IconUrl":  "https://raw.githubusercontent.com/BoxuChan/EmoteCounterHonorific/master/EmoteCounterHonorific/assets/icon.png",
         "Tags":  [
-            "Boxu",
-            "EmoteCounter",
-            "Emote",
-            "Counter",
-            "Title",
-            "Honorific"
-        ]
+                     "Boxu",
+                     "EmoteCounter",
+                     "Emote",
+                     "Counter",
+                     "Title",
+                     "Honorific"
+                 ]
     },
     {
         "Author":  "Boxu",
@@ -131,7 +131,7 @@
         "TestingDalamudApiLevel":  15,
         "IsHide":  "False",
         "IsTestingExclusive":  "False",
-        "DownloadCount":  21,
+        "DownloadCount":  39,
         "LastUpdate":  0,
         "LoadPriority":  0,
         "DownloadLinkInstall":  "https://github.com/BoxuChan/PluginList/releases/download/2.0.0.0/PluginList.zip",
@@ -139,11 +139,11 @@
         "DownloadLinkUpdate":  "https://github.com/BoxuChan/PluginList/releases/download/2.0.0.0/PluginList.zip",
         "IconUrl":  "https://raw.githubusercontent.com/BoxuChan/PluginList/master/PluginList/assets/icon.png",
         "Tags":  [
-            "Boxu",
-            "PluginList",
-            "Plugin",
-            "List"
-        ]
+                     "Boxu",
+                     "PluginList",
+                     "Plugin",
+                     "List"
+                 ]
     },
     {
         "Author":  "Khloe Leclair, Boxu",
@@ -159,13 +159,13 @@
         "IsTestingExclusive":  "False",
         "IconUrl":  "https://raw.githubusercontent.com/KhloeLeclair/WTSync/main/images/icon.png",
         "Tags":  [
-            "Boxu",
-            "Khloe",
-            "UI",
-            "WT",
-            "Wondrous",
-            "Tails"
-        ]
+                     "Boxu",
+                     "Khloe",
+                     "UI",
+                     "WT",
+                     "Wondrous",
+                     "Tails"
+                 ]
     },
     {
         "Author":  "Originally by kcuY (Peeping Tim), Edited by BoxuChan",
@@ -181,7 +181,7 @@
         "TestingDalamudApiLevel":  15,
         "IsHide":  "False",
         "IsTestingExclusive":  "False",
-        "DownloadCount":  99,
+        "DownloadCount":  126,
         "LastUpdate":  0,
         "LoadPriority":  0,
         "DownloadLinkInstall":  "https://github.com/BoxuChan/PeepingCat/releases/download/2.8.0.2/PeepingCat.zip",
@@ -189,11 +189,11 @@
         "DownloadLinkUpdate":  "https://github.com/BoxuChan/PeepingCat/releases/download/2.8.0.2/PeepingCat.zip",
         "IconUrl":  "https://raw.githubusercontent.com/BoxuChan/PeepingCat/master/PeepingCat/assets/logo.png",
         "Tags":  [
-            "Peeping Cat",
-            "PCat",
-            "kcuy",
-            "Boxu",
-            "BoxuChan"
-        ]
+                     "Peeping Cat",
+                     "PCat",
+                     "kcuy",
+                     "Boxu",
+                     "BoxuChan"
+                 ]
     }
 ]
